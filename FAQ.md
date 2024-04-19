@@ -83,7 +83,7 @@ If you give Hermie this little starfish, Hermie will reward you one item.
 
 NOTE [1]: Red Goblet is not strictly required, you can use Membership Card too.
 
-NOTE [2]: If Hard Logic is set to true, then neither Thunderhand nor Green Pearl Bean are required to get past Joke's End. It is possible to squeeze your way through the slow rolling rocks. Yes, you can do this consistently with practice. See [https://youtu.be/1yli9KOyrPE](this video) to see how it's done.
+NOTE [2]: If Hard Logic is set to true, then neither Thunderhand nor Green Pearl Bean are required to get past Joke's End. It is possible to squeeze your way through the slow rolling rocks. Yes, you can do this consistently with practice. See [this video](https://youtu.be/1yli9KOyrPE) to see how it's done.
 
 NOTE [3]: If Bowser's Castle is NOT skipped, then both Red Goblet and Thunderhand will *always* be required! Green Pearl Bean could still be skipped if you use Hard Logic.
 
